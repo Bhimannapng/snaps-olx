@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Panel - SNPSU OLX Campus</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+</head>
+
+<body class="gradient-bg">
+
+  <div class="user-bar glass">
+    <span>Admin Mode</span>
+    <button class="btn tiny" onclick="adminLogout()">Logout</button>
+  </div>
+
+  <header class="app-header option-a-header">
+    <div class="header-center">
+      <h1>Admin Panel</h1>
+      <p class="tagline">Manage all SNPSU OLX Campus items</p>
+    </div>
+  </header>
+
+  <section class="items-section">
+    <h2 class="section-title">All Items (Admin)</h2>
+    <div id="adminItemsList" class="items-grid"></div>
+  </section>
+
+  <script src="firebase.js"></script>
+  <script src="auth.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

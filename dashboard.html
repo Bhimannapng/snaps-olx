@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>SNPSU OLX Campus - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+</head>
+
+<body class="gradient-bg">
+
+  <div class="user-bar glass">
+    <span>Logged in as: <span id="userEmail"></span></span>
+    <button class="btn tiny" onclick="logout()">Logout</button>
+  </div>
+
+  <header class="app-header option-a-header">
+    <div class="header-center">
+      <h1>SNPSU OLX Campus</h1>
+      <p class="tagline">Buy • Sell • Exchange • Inside Campus</p>
+      <a href="all-items.html" class="btn view-all">View All Items</a>
+    </div>
+  </header>
+
+  <section class="card upload-card glass">
+    <h2 class="section-title">Post a new item</h2>
+    <input type="text" id="itemName" placeholder="Item Name" class="input">
+    <input type="text" id="itemPrice" placeholder="Price (₹)" class="input">
+    <textarea id="itemDesc" placeholder="Short description" class="input textarea"></textarea>
+    <input type="file" id="itemImage" class="input file-input">
+    <input type="text" id="itemMobile" placeholder="Your mobile number" class="input">
+    <button onclick="uploadItem()" class="btn primary full">Post Item</button>
+  </section>
+
+  <section class="items-section">
+    <h2 class="section-title">My Items</h2>
+    <div id="myItemsList" class="items-grid"></div>
+  </section>
+
+  <script src="firebase.js"></script>
+  <script src="auth.js"></script>
+  <script src="dashboard.js"></script>
+  <script>
+   loadAllItems();
+</script>
+
+</body>
+</html>

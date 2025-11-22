@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>SNPSU OLX Campus - Login</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Firebase v8 -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+</head>
+
+<body class="gradient-bg">
+
+  <div class="auth-wrapper">
+    <div class="card auth-card glass">
+      <h2 class="card-title">SNPSU OLX Login</h2>
+
+      <input id="email" type="email" placeholder="College email" class="input">
+      <input id="password" type="password" placeholder="Password" class="input">
+
+      <div class="auth-buttons">
+        <button onclick="login()" class="btn primary">Login</button>
+        <button onclick="signup()" class="btn ghost">Signup</button>
+      </div>
+
+      <button onclick="goAdmin()" class="btn admin-mode">Admin Mode</button>
+    </div>
+  </div>
+
+  <script src="firebase.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
